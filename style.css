@@ -1,0 +1,134 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px 12px;
+    background: linear-gradient(135deg, #e9ddff, #c7b5fa, #eee7ff);
+    font-family: Georgia, serif;
+    display: flex;
+    justify-content: center;
+}
+
+.poster {
+    width: 100%;
+    max-width: 450px;
+    min-height: 1150px;
+    padding: 30px 25px;
+    text-align: center;
+    background: linear-gradient(160deg, #f7f1ff, #d9caff, #eee6ff);
+    border-radius: 20px;
+    box-shadow: 0 10px 35px rgba(73, 42, 130, 0.2);
+    color: #21145e;
+}
+
+h1 {
+    font-family: Arial, sans-serif;
+    font-size: 43px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin: 5px 0 20px;
+}
+
+.programme {
+    border: 2px dashed #6650b8;
+    border-radius: 18px;
+    padding: 17px 8px;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-style: italic;
+    font-weight: bold;
+    color: #49358f;
+}
+
+.description {
+    font-size: 19px;
+    font-style: italic;
+    line-height: 1.6;
+    margin: 25px 0 15px;
+}
+
+.calculator img {
+    width: 190px;
+    max-width: 80%;
+    height: 390px;
+    object-fit: contain;
+}
+
+.reward-text {
+    font-size: 20px;
+    font-style: italic;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.qr-section {
+    background: white;
+    border-radius: 22px;
+    padding: 20px 15px;
+    margin-top: 25px;
+    box-shadow: 0 6px 18px rgba(66, 44, 130, 0.18);
+}
+
+.scan {
+    font-size: 19px;
+    font-style: italic;
+    margin: 5px 0 15px;
+}
+
+.qr-code {
+    width: 155px;
+    height: 155px;
+    object-fit: contain;
+}
+
+.worth {
+    font-size: 18px;
+    font-style: italic;
+    margin: 12px 0 0;
+}
+
+.qr-section h2 {
+    font-size: 48px;
+    font-style: italic;
+    color: #354d9b;
+    margin: 0;
+}
+
+.serial {
+    text-align: left;
+    font-size: 11px;
+    color: #555;
+    margin: 10px 5px 0;
+}
+
+.footer {
+    text-align: left;
+    font-size: 10px;
+    font-style: italic;
+    margin-top: 30px;
+    color: #39266f;
+}
+
+.footer p {
+    margin: 7px 0;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 12px 8px;
+    }
+
+    .poster {
+        padding: 25px 18px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    .programme {
+        font-size: 22px;
+    }
+}
